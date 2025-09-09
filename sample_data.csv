@@ -1,0 +1,6 @@
+date,city,temp_c,humidity,notes
+2025-09-01,Doha,45,,hot
+2025-09-01,Doha,45,,hot
+2025-09-02,Al Khor,43,0.55,
+2025-09-03,Doha,,0.60,missing temp
+,Doha,44,0.58,missing date
